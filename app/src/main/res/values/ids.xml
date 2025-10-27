@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="rvHistory" type="id" />
+    <item name="btnClearHistory" type="id" />
+    <item name="btnGetCurrentLocation" type="id" />
+    <item name="progressBar" type="id" />
+    <item name="btnSearch" type="id" />
+    <item name="etSearchLocation" type="id" />
+</resources>
